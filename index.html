@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>غرف نوم الأندلس — الروابط</title>
+<style>
+  :root{
+    --teal:#1d3f41;
+    --teal-soft:#2b5a5c;
+    --gold:#c9a227;
+    --bg:#f6f4ef;
+    --card:#ffffff;
+    --text:#1f2a2a;
+    --muted:#6b7b7b;
+    --line:#e4e0d6;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Cairo",Tahoma,Arial,sans-serif;
+    line-height:1.6;
+    -webkit-text-size-adjust:100%;
+  }
+  header{
+    background:var(--teal);
+    color:#fff;
+    padding:28px 20px 24px;
+    border-bottom:4px solid var(--gold);
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  header h1{
+    margin:0 0 6px;
+    font-size:1.5rem;
+    font-weight:700;
+    letter-spacing:0;
+  }
+  header p{
+    margin:0;
+    font-size:.92rem;
+    color:#d6e2e2;
+  }
+  main{padding:18px 14px 40px}
+  .count{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin:0 0 16px;
+    font-size:.82rem;
+    color:var(--muted);
+  }
+  .count span{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:4px 10px;
+  }
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:14px 14px 12px;
+    margin-bottom:12px;
+    box-shadow:0 1px 2px rgba(29,63,65,.05);
+  }
+  .card-head{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:8px;
+  }
+  .num{
+    flex:0 0 auto;
+    width:28px;height:28px;
+    border-radius:50%;
+    background:var(--teal);
+    color:#fff;
+    font-size:.8rem;
+    font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .name{
+    font-size:1.12rem;
+    font-weight:700;
+    margin:0;
+    flex:1 1 auto;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .tag{
+    font-size:.72rem;
+    padding:2px 8px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    color:var(--muted);
+    background:#faf9f5;
+  }
+  .tag.ok{color:#1d6b4f;border-color:#c8e4d6;background:#effaf4}
+  .tag.no{color:#9a4b2f;border-color:#f0d6c8;background:#fdf3ee}
+  .tag.note{color:#8a6d12;border-color:#f0e4bb;background:#fdf9ec}
+  .links{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px;
+  }
+  .btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    text-decoration:none;
+    font-size:.86rem;
+    font-weight:600;
+    padding:10px 8px;
+    border-radius:11px;
+    border:1px solid transparent;
+    min-height:42px;
+    text-align:center;
+  }
+  .btn.site{background:var(--teal);color:#fff}
+  .btn.site:active{background:var(--teal-soft)}
+  .btn.drive{background:#fff;color:var(--teal);border-color:#c9d6d6}
+  .btn.off{
+    background:#f4f2ec;
+    color:#a7a49a;
+    border-color:var(--line);
+    cursor:not-allowed;
+    font-weight:500;
+  }
+  .sub{
+    font-size:.78rem;
+    color:var(--muted);
+    margin:8px 0 0;
+  }
+  .notes{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:14px;
+    margin-top:18px;
+  }
+  .notes h2{
+    font-size:.95rem;
+    margin:0 0 8px;
+    color:var(--teal);
+  }
+  .notes ul{margin:0;padding-inline-start:18px}
+  .notes li{font-size:.84rem;color:#4a5a5a;margin-bottom:6px}
+  footer{
+    text-align:center;
+    font-size:.75rem;
+    color:#9aa8a8;
+    padding:0 16px 28px;
+  }
+  @media (max-width:380px){
+    .links{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>غرف نوم الأندلس</h1>
+    <p>كل غرفة: صفحة المنتج على موقع الأندلس + فولدر الصور على الدرايف</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="count">
+    <span>12 غرفة</span>
+    <span>11 صفحة على الموقع</span>
+    <span>6 فولدرات درايف</span>
+  </div>
+
+  <section class="card">
+    <div class="card-head"><div class="num">1</div><h2 class="name">نوم ايس</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag no">مفيش فولدر درايف</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/ice-modern-wooden-bedroom-egypt/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <span class="btn off">مفيش فولدر</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">2</div><h2 class="name">براون</h2></div>
+    <div class="tags"><span class="tag no">مش موجود على الموقع</span><span class="tag no">مفيش فولدر درايف</span></div>
+    <div class="links">
+      <span class="btn off">مفيش صفحة</span>
+      <span class="btn off">مفيش فولدر</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">3</div><h2 class="name">روفانا</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag no">مفيش فولدر درايف</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d8%b1%d9%88%d9%81%d8%a7%d9%86%d8%a7-rovana-bed-room/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <span class="btn off">مفيش فولدر</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">4</div><h2 class="name">يامال</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag ok">الدرايف ✓</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/yamal-modern-wooden-bedroom-egypt/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <a class="btn drive" href="https://drive.google.com/drive/folders/1aYpq_RlJ9qX-GGJfoBuvt8S143Iy4c69" target="_blank" rel="noopener">فولدر الدرايف</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">5</div><h2 class="name">فيردي</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag ok">الدرايف ✓</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d9%86%d9%8a%d9%88-%da%a4%d9%8a%d8%b1%d8%af%d9%8a/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <a class="btn drive" href="https://drive.google.com/drive/folders/10gZjPqkVVVpIC6YgUEigby4KEYpvI2FK" target="_blank" rel="noopener">فولدر الدرايف</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">6</div><h2 class="name">مايا</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag ok">الدرايف ✓</span><span class="tag note">فولدر غرفة شباب مايا</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d9%85%d8%a7%d9%8a%d8%a7-maia-bed-room/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <a class="btn drive" href="https://drive.google.com/drive/folders/1dZWugguIQLBC0DicEJWB8GcWilxN5zZS" target="_blank" rel="noopener">فولدر الدرايف</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">7</div><h2 class="name">بيج بوس</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag ok">الدرايف ✓</span><span class="tag note">الفولدر ستايل باقة</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d8%a8%d9%8a%d8%ac-%d8%a8%d9%88%d8%b3-big-boss-bed-room/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <a class="btn drive" href="https://drive.google.com/drive/folders/1ZuaHvkfLUHvmF9My6bdd1MFOFu1jfEzz" target="_blank" rel="noopener">فولدر الدرايف</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">8</div><h2 class="name">نيوليلي اكسترا</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag ok">الدرايف ✓</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/new-lili-extra-bedroom/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <a class="btn drive" href="https://drive.google.com/drive/folders/1GijwtYtCd-B5-KoA0h4w_WNWvYiSksTt" target="_blank" rel="noopener">فولدر الدرايف</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">9</div><h2 class="name">نيبال</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag no">مفيش فولدر درايف</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/nibal-bedroom-%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d9%86%d9%8a%d8%a8%d8%a7%d9%84/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <span class="btn off">مفيش فولدر</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">10</div><h2 class="name">ايلاند</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag no">مفيش فولدر درايف</span><span class="tag note">مفيش نسخة «لون فاتح»</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d8%a3%d9%8a%d9%84%d8%a7%d9%86%d8%af-island-bed-room/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <span class="btn off">مفيش فولدر</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">11</div><h2 class="name">نيوجالكس</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag ok">الدرايف ✓</span><span class="tag note">الفولدر غالباً جلاكس القديمة</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d9%86%d9%8a%d9%88-%d8%ac%d9%84%d8%a7%d9%83%d8%b3/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <a class="btn drive" href="https://drive.google.com/drive/folders/1iVztOUob7UQaMuHIHTn8XDkRWiDBIYlQ" target="_blank" rel="noopener">فولدر الدرايف</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><div class="num">12</div><h2 class="name">لاينز</h2></div>
+    <div class="tags"><span class="tag ok">الموقع ✓</span><span class="tag no">مفيش فولدر درايف</span></div>
+    <div class="links">
+      <a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d9%86%d9%88%d9%85-%d9%84%d8%a7%d9%8a%d9%86%d8%b2-lines-bed-room/" target="_blank" rel="noopener">صفحة المنتج</a>
+      <span class="btn off">مفيش فولدر</span>
+    </div>
+  </section>
+
+  <section class="notes">
+    <h2>ملاحظات</h2>
+    <ul>
+      <li>«براون» مش موجود على الموقع خالص (اتدوّر في كل المنتجات 406 وبحث عربي وإنجليزي).</li>
+      <li>«ايلاند» فيه صفحة واحدة بس على الموقع، مفيش نسخة «لون فاتح».</li>
+      <li>«مايا» و«لاينز» ليهم أكتر من نسخة على الموقع (غرفة شباب، ونيو مايا) — اللينك هنا للاسم بالظبط.</li>
+      <li>فولدر «نيوجالكس» على الدرايف شكله جلاكس القديمة مش نيو — محتاج تأكيد.</li>
+      <li>فولدر «بيج بوس» ستايل باقة مش أوضة لوحدها.</li>
+      <li>مفيش فولدرات في الدرايف لـ: ايس، براون، روفانا، نيبال، ايلاند، لاينز.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>آخر تحديث: 9 ديسمبر 2026</footer>
+</body>
+</html>
