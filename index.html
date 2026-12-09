@@ -67,6 +67,12 @@ main{padding:32px 0 44px}
 }
 .thumb{position:relative;aspect-ratio:4/3;background:#f3f1ec;overflow:hidden}
 .thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.sold img{filter:grayscale(.5) brightness(.82)}
+.badge-sold{position:absolute;inset-inline:0;top:50%;transform:translateY(-50%);z-index:2;
+  background:rgba(22,42,42,.78);color:#fff;text-align:center;
+  font-size:1.05rem;font-weight:700;letter-spacing:.24em;padding:11px 0;text-indent:.24em}
+@media(max-width:480px){.badge-sold{font-size:.95rem;letter-spacing:.2em;padding:10px 0;text-indent:.2em}}
+
 .thumb.blank{display:flex;align-items:center;justify-content:center;
   background:linear-gradient(150deg,#f4f2ec 0%,#eaf1f0 100%)}
 .thumb.blank .blank-in{display:flex;flex-direction:column;align-items:center;gap:9px}
@@ -144,7 +150,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:22px 20px 30px;t
         غرف النوم <span class="count">13</span>
       </button>
       <button class="tab" id="tab-kids" role="tab" aria-selected="false" aria-controls="panel-kids" type="button">
-        غرف الأطفال <span class="count">7</span>
+        غرف الأطفال <span class="count">8</span>
       </button>
       <button class="tab" id="tab-dining" role="tab" aria-selected="false" aria-controls="panel-dining" type="button">
         السفرة <span class="count">16</span>
@@ -319,6 +325,14 @@ footer{background:#fff;border-top:1px solid var(--line);padding:22px 20px 30px;t
           <div class="top"><h3 class="name">براكت — موديل 1</h3></div>
           <ul class="sizes"><li><span>سرير</span><b>120 سم × 2</b></li><li><span>كومود</span><b>50 سم</b></li><li><span>دولاب جرار</span><b>160 سم</b></li></ul>
           <div class="links single"><a class="btn site" href="https://alandalosfurniture.com/product/%d8%ba%d8%b1%d9%81%d8%a9-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%a8%d8%b1%d8%a7%d9%83%d8%aa-bracket-kids-room-2/" target="_blank" rel="noopener">صفحة المنتج</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb sold"><img src="https://alandalosfurniture.com/wp-content/uploads/2026/06/FullSizeRender-scaled.jpg" alt="براكت — موديل 2" loading="lazy" decoding="async"><span class="num">8</span><span class="badge-sold">SOLD OUT</span></div>
+        <div class="body">
+          <div class="top"><h3 class="name">براكت — موديل 2</h3></div>
+          <ul class="sizes"><li><span>سرير</span><b>120 سم × 2</b></li><li><span>كومود</span><b>60 سم</b></li><li><span>تسريحة</span><b>160 سم</b></li><li><span>دولاب</span><b>230 سم</b></li><li><span>وحدة مكتبية</span><b>مدمجة في الدولاب</b></li><li class="single"><span>إضاءة داخلية</span></li></ul>
+          <div class="links single"><a class="btn site" href="https://alandalosfurniture.com/product/new-bracket-youth-bedroom-egypt/" target="_blank" rel="noopener">صفحة المنتج</a></div>
         </div>
       </article>
       </div>
